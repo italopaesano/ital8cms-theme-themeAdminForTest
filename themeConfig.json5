@@ -1,0 +1,10 @@
+// This file follows the JSON5 standard - comments and trailing commas are supported
+{
+  // 'active' e 'isInstalled' vengono comunque forzati a 0 dal modulo
+  // themesInstall durante l'installazione: i valori qui sono solo orientativi.
+  "active": 0,
+  "isInstalled": 0,
+  "weight": 100,
+  "isAdminTheme": true,
+  "pluginDependency": {},
+}

@@ -1,0 +1,9 @@
+// This file follows the JSON5 standard - comments and trailing commas are supported
+{
+  "name": "themeAdminForTest",
+  "version": "1.0.0",
+  "description": "Tema admin di test per la barra di progress (volutamente ciccione).",
+  "author": "Italo Paesano",
+  "email": "italopaesano@protonmail.com",
+  "license": "ISC",
+}
